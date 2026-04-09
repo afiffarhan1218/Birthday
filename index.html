@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>🎂 Happy Birthday, Bestie! 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="birthday-container">
+        <div class="birthday-card">
+            <!-- Animated header -->
+            <div class="emoji-float">🎈🎂🎁</div>
+            <h1 class="greeting" id="greeting">Happy Birthday!</h1>
+            <div class="friend-name" id="friendName">My Wonderful Friend 💖</div>
+            
+            <!-- Interactive birthday message generator -->
+            <div class="message-box">
+                <p id="dynamicMessage" class="dynamic-message">Click the balloon to get a birthday wish! 🎈</p>
+                <button class="wish-btn" id="wishBtn">🎈 Pop a Wish 🎈</button>
+            </div>
+            
+            <!-- Candle & Cake area with click counter -->
+            <div class="cake-section">
+                <div class="cake-wrapper">
+                    <div class="cake">
+                        <div class="plate"></div>
+                        <div class="layer layer-bottom"></div>
+                        <div class="layer layer-middle"></div>
+                        <div class="layer layer-top"></div>
+                        <div class="candles" id="candlesContainer">
+                            <div class="candle" data-candle="0">
+                                <div class="flame"></div>
+                                <div class="wick"></div>
+                                <div class="stick"></div>
+                            </div>
+                            <div class="candle" data-candle="1">
+                                <div class="flame"></div>
+                                <div class="wick"></div>
+                                <div class="stick"></div>
+                            </div>
+                            <div class="candle" data-candle="2">
+                                <div class="flame"></div>
+                                <div class="wick"></div>
+                                <div class="stick"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="blow-hint">💨 Blow out the candles! (Click on flames) 💨</p>
+                </div>
+                <div class="counter-box">
+                    <span>🎂 Candles lit: </span>
+                    <span id="candleCounter" class="candle-count">3</span>
+                    <span> / 3</span>
+                </div>
+            </div>
+            
+            <!-- Music toggle & fun facts -->
+            <div class="music-control">
+                <button id="musicBtn" class="music-btn">🔊 Play Birthday Jam</button>
+                <p class="fun-fact" id="funFact">✨ Fun fact: You're amazing! ✨</p>
+            </div>
+            
+            <!-- Photo frame surprise (interactive) -->
+            <div class="surprise-frame" id="surpriseFrame">
+                <div class="frame-inner">
+                    <span class="frame-emoji">📸</span>
+                    <span class="surprise-text">Click for a birthday surprise!</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Hidden audio element -->
+    <audio id="birthdaySong" loop preload="auto">
+        <source src="song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>
